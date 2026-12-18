@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Arquivos temporários do Power BI e do sistema
+*.tmp
+~$*
+Thumbs.db
