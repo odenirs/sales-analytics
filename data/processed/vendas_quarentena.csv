@@ -1,0 +1,11 @@
+ID_Venda,Data_Venda,Produto,Categoria,Quantidade,Preco_Unitario,Custo_Unitario,Cliente,Cidade,Estado,Vendedor,Forma_Pagamento
+V00639,2024-05-01,Suporte para Notebook Alumínio,Acessórios,80,98.07,58.54,Nicolas Correia,Porto Alegre,RS,Rafael Menezes,Cartão de Crédito
+V00681,2024-05-06,Notebook HP 250 G9 i3 8GB 256GB,Notebooks,80,2591.78,2049.73,Daniela Ribeiro,Feira de Santana,BA,Rafael Menezes,Cartão de Crédito
+V00884,2024-06-03,SSD 480GB SATA,Componentes,200,225.78,184.49,Tatiane Lima,Joinville,SC,Beatriz Macedo,Pix
+V01324,2024-08-15,Notebook Samsung Galaxy Book2 i5 8GB 512GB,Notebooks,50,3965.64,3429.15,Heloísa Gomes,Petrópolis,RJ,Renata Campos,Cartão de Crédito
+V02024,2024-11-21,Mouse Sem Fio 1600 DPI,Periféricos,150,82.35,54.78,Gabriel Pereira,Manaus,AM,Marcelo Pinto,Boleto
+V02472,2025-01-17,Mousepad Gamer Extended,Periféricos,80,101.03,61.81,Ana Pereira,Uberlândia,MG,Renata Campos,Cartão de Débito
+V02699,2025-02-26,Fonte 500W 80 Plus,Componentes,80,310.69,240.16,Gustavo Gomes,Joinville,SC,Patrícia Lopes,Cartão de Crédito
+V02996,2025-04-13,"All-in-One 23,8 pol i5 8GB SSD 256GB",Computadores,50,4343.7,3651.77,Felipe Ferreira,Rio de Janeiro,RJ,Thiago Barros,Pix
+V03332,2025-05-29,Teclado Sem Fio Slim,Periféricos,100,141.52,101.8,Carlos Oliveira,Florianópolis,SC,Rafael Menezes,Pix
+V04205,2025-10-02,Webcam Full HD 1080p,Periféricos,150,258.81,167.17,Camila Barbosa,Manaus,AM,Marcelo Pinto,Pix
