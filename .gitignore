@@ -225,3 +225,5 @@ __marimo__/
 *.tmp
 ~$*
 Thumbs.db
+# Backup local do Power BI
+dashboard/*.backup.pbix

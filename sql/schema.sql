@@ -38,6 +38,12 @@ CREATE TABLE vendas (
     FOREIGN KEY (id_vendedor) REFERENCES vendedores (id_vendedor)
 );
 
+-- Índices para consultas analíticas e junções da fato de vendas.
+CREATE INDEX idx_vendas_data_venda ON vendas (data_venda);
+CREATE INDEX idx_vendas_cliente ON vendas (id_cliente);
+CREATE INDEX idx_vendas_produto ON vendas (id_produto);
+CREATE INDEX idx_vendas_vendedor ON vendas (id_vendedor);
+
 CREATE VIEW vw_vendas_detalhadas AS
 SELECT v.id_venda,
        v.data_venda,
